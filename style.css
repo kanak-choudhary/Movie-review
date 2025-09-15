@@ -1,0 +1,121 @@
+ .nav {
+            height: 100px;
+            width: 100%;
+            display: flex;
+            background-color: #14B8A6;
+
+        }
+
+        .logodiv {
+            font-size: 26px;
+            margin-top: 25px;
+        }
+
+        .link-div {
+            margin-left: auto;
+            display: flex;
+            margin-top: 25px;
+            font-size: 23px;
+
+
+
+        }
+
+        #logo {
+            margin-left: 10px;
+
+        }
+
+        .link-div a {
+            color: #FFFFFF;
+        }
+
+        .link-div a:hover {
+            color: rgb(4, 5, 5);
+        }
+
+        /* .sec1 {
+            margin-top: ;
+        } */
+
+        .first-div {
+            height: 400px;
+            width: 100%;
+            text-align: center;
+            /* background-color: rgb(153, 150, 105); */
+            background-image: url("https://images.thedirect.com/media/article_full/marvel-posters-ranked.jpg");
+            background-size: 100% 500px;
+            background-repeat: no-repeat;
+            /* back */
+            display: flex;
+            /* flex-direction: column; */
+            /* text-shadow: 1px 1px 5px black; */
+        }
+
+        .second-div {
+            height: 200px;
+            width: 100%;
+            text-align: center;
+            background-color: #F3F4F6;
+
+            color: #14B8A6;
+            display: flex;
+            flex-direction: column;
+            text-shadow: 1px 1px 2px black;
+
+            /* margin-top: px; */
+            H1 {
+                font-size: 23PX;
+            }
+        }
+
+        .movie1 {
+            background-color: #838f92;
+            display: flex;
+
+        }
+
+        .dis1 {
+            margin-top: 50px;
+            margin-left: 50px;
+            color: #333;
+        }
+
+        .list {
+            display: flex;
+            background-color: #FFFFFF;
+            color: #111f1d;
+            margin-left: 50px;
+        }
+
+         .contact {
+            background: #eaf2fa;
+            padding: 20px;
+        }
+        .contact h3 {
+            margin-bottom: 15px;
+        }
+        .contact input, .contact textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .contact button {
+            background: #333;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+        }
+        .contact button:hover {
+            background: #555;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
